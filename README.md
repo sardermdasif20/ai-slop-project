@@ -1,5 +1,5 @@
 # 🎮 AI SLOP PROJECT
-### A Collection of Indie Browser Games
+### Seven Browser Games and a Python Simulation
 
 Welcome to my game development portfolio! This repository contains original browser game projects featuring horror, adventure, simulation, action and cybersecurity themes.
 
@@ -11,7 +11,7 @@ Welcome to my game development portfolio! This repository contains original brow
 
 | Game | Description | Play |
 |---|---|---|
-| 🌌 Chaosverse | An action game adventure | [▶ PLAY NOW](https://sardermdasif20.github.io/ai-slop-project/chaosverse/) |
+| 🌌 Chaosverse | An artificial-life sandbox built with Python and Pygame | [Run Chaosverse locally](chaosverse/README.md) |
 | 🌊 Echoes of the Deep | An atmospheric underwater adventure | [▶ PLAY NOW](https://sardermdasif20.github.io/ai-slop-project/echoes-of-the-deep/) |
 | 💎 Emerald Run | An exciting running adventure | [▶ PLAY NOW](https://sardermdasif20.github.io/ai-slop-project/emerald-run/) |
 | 👻 Nishir Daak | Bengali folklore-inspired horror | [▶ PLAY NOW](https://sardermdasif20.github.io/ai-slop-project/nishir-daak/) |
@@ -72,7 +72,7 @@ git clone https://github.com/sardermdasif20/ai-slop-project.git
 
 2. Open the project folder.
 3. Enter the game folder you want to play.
-4. Open its `index.html` in your browser.
+4. For a browser game, serve the repository with `python -m http.server 8000` and open `http://localhost:8000/<game-folder>/`. For Chaosverse, follow its linked setup guide.
 
 Some games may require an internet connection for external libraries or resources.
 
