@@ -2,7 +2,6 @@ import math
 import random
 from collections import deque
 from dataclasses import dataclass
-import pygame
 from .config import WORLD_WIDTH, WORLD_HEIGHT, INITIAL_CREATURES, INITIAL_FOOD, MAX_FOOD, HISTORY_LENGTH
 from .oracle import Oracle
 
