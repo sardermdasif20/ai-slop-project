@@ -1,4 +1,4 @@
-from chaosverse.world import World
+from chaosverse.world import Food, World
 
 def test_world_starts_with_creatures_and_food():
     world = World(seed=1)
@@ -22,3 +22,18 @@ def test_update_advances_tick():
     before = world.tick
     world.update(0.1)
     assert world.tick == before + 1
+
+
+def test_creature_eats_food_when_it_reaches_it_in_the_current_update():
+    world = World(seed=4)
+    creature = world.creatures[0]
+    creature.x, creature.y, creature.speed = 100, 100, 60
+    world.creatures = [creature]
+    world.food = [Food(112, 100)]
+    world.food_rate = 0
+    energy = creature.energy
+
+    world.update(0.1)
+
+    assert not world.food
+    assert creature.energy > energy

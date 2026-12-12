@@ -71,14 +71,13 @@ class World:
             if target:
                 dx, dy = target.x - creature.x, target.y - creature.y
                 distance = math.hypot(dx, dy)
+                step = min(distance, creature.speed * dt)
                 if distance > 1:
-                    step = min(distance, creature.speed * dt)
                     creature.x += dx / distance * step
                     creature.y += dy / distance * step
-                if distance < 10:
+                if distance - step < 10:
                     creature.energy = min(125, creature.energy + target.nutrition)
-                    if target in self.food:
-                        self.food.remove(target)
+                    self.food.remove(target)
 
             temperature_penalty = abs(self.temperature - creature.preferred_temp) * 0.10
             creature.energy -= dt * (2.1 + creature.speed * 0.012 + temperature_penalty)
